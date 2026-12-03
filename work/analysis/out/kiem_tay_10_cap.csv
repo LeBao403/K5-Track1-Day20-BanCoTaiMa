@@ -1,0 +1,11 @@
+﻿ma_hv,video,dur,n_open,n_ended,n_seek,union_sec,cov_union,cov_raw,seek_to_end,luat_R2_xem_het,nguoi_kiem_ket_luan,khop,ghi_chu
+HV4056A5,d02-r2-v02,192.4,1,0,0,0.0,0.0,0.0,False,False,,,
+HV2A62F3,d02-r2-v01,352.7,1,1,0,352.7,1.0,1.0,False,True,,,
+HV12BE81,d08-r1-v03,220.3,1,0,0,0.0,0.0,0.0,False,False,,,
+HV00CEC1,d09-r2-v01,262.2,10,0,14,211.8,0.8077803203661328,1.6502669717772693,False,False,,,
+HVDB5201,d02-r2-v01,352.7,3,0,1,182.3,0.5168698610717324,0.545506095832152,False,False,,,
+HV319E64,d03-r2-v03,158.8,1,0,0,0.0,0.0,0.0,False,False,,,
+HVFEDBBB,d03-r2-v01,229.2,3,0,0,0.0,0.0,0.0,False,False,,,
+HV2FBEA3,d12-r1-v06,241.6,1,1,0,241.6,1.0,1.0,False,True,,,
+HVDB5201,d06-r1-v01,321.0,2,0,1,311.4,0.9700934579439252,1.0532710280373832,False,True,,,
+HV365409,d07-r2-v01,309.4,2,1,0,309.4,1.0,1.0,False,True,,,
