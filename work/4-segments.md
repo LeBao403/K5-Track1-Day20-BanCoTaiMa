@@ -75,7 +75,7 @@ HV949369 và HV8303D9 đều có nhiều ngày học và nhiều video mở hơn
 
 **Câu hỏi:** Sản phẩm có đang giúp người học hiểu bài trước buổi lớp không, và tính năng AI có đáng đầu tư tiếp không?
 
-**Kết luận** (Có / Không / Chưa đủ chứng cứ): **Chưa đủ chứng cứ.** Data cho thấy phần lớn người học chưa đi tới bước tiếp nhận trọn bài: 58,4% người hoạt động chỉ ghé dưới 3 ngày, và chỉ 8,4% người viết lại được một ý trong sổ. Ở nhóm đã học thật, AI có được dùng để hiểu: người có tự hỏi AI xem hết video nhiều hơn, và nhóm Học chủ động có tỷ lệ người trả lời bạn học AI cao gấp khoảng 6 tới 9 lần hai nhóm kia (51,2% so với 8,1% và 5,9%). Nhưng data không có kết quả câu hỏi trong bài, nên chưa đo được "hiểu" trực tiếp. Tính năng AI đáng đầu tư tiếp, với điều kiện sửa lỗi trả lời lạc câu hỏi và đo được kết quả học.
+**Kết luận** (Có / Không / Chưa đủ chứng cứ): **Chưa đủ chứng cứ.** Data cho thấy phần lớn người học chưa đi tới bước tiếp nhận trọn bài: 58,7% người hoạt động chỉ ghé dưới 3 ngày, và chỉ 8,4% người viết lại được một ý trong sổ. Ở nhóm đã học thật, AI có được dùng để hiểu: người có tự hỏi AI xem hết video nhiều hơn, và nhóm Học chủ động có tỷ lệ người trả lời bạn học AI cao gấp khoảng 6 tới 9 lần hai nhóm kia (51,2% so với 8,1% và 5,9%). Nhưng data không có kết quả câu hỏi trong bài, nên chưa đo được "hiểu" trực tiếp. Tính năng AI đáng đầu tư tiếp, với điều kiện sửa lỗi trả lời lạc câu hỏi và đo được kết quả học.
 
 | Con số chứng minh | Định nghĩa | Mẫu số |
 |---|---|---|
