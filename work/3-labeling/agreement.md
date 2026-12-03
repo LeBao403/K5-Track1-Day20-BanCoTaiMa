@@ -55,3 +55,19 @@ Trong 93 tin `bam_nut`, 70 tin có tiền tố của nút (khớp tỷ lệ 23,3
 | `khong_ro` | 12 | 4,0 |
 
 Hai mức cao nhất của bộ A (`hoi_sau` và `neu_y_rieng`) cộng lại là 48 tin, tức 16%. Gần một phần năm số tin (`coc_loc` cộng `ngoai_bai`, 49 tin, 16,3%) không phục vụ việc học.
+
+## Đọc kết quả (Bước 7)
+
+Biểu đồ cho phần Trợ giảng AI của dashboard: [B4_nhan_A.png](../dashboard/parts/B4_nhan_A.png), vẽ bằng [analysis/nhan_ket_qua.py](../analysis/nhan_ket_qua.py), số ở [analysis/out/nhan_ket_qua_output.md](../analysis/out/nhan_ket_qua_output.md).
+
+Giả thuyết 1 ở Chặng 2 ("tự hỏi AI thì xem hết video nhiều hơn") giờ kiểm lại được theo mức chủ động, thay vì chỉ "có hỏi hay không". Lấy 145 người có tin trong mẫu 300, xếp mỗi người theo mức cao nhất trong các tin của họ, rồi tính tỷ lệ xem hết trên các cặp người × video đã phát:
+
+| Mức cao nhất của người đó | Số người | Cặp đã phát được xem hết |
+|---|---:|---:|
+| Có tin `hoi_sau` hoặc `neu_y_rieng` (mức 3, 4) | 35 | 73,8% (336/455) |
+| Cao nhất là `tu_hoi` (mức 2) | 45 | 73,9% (238/322) |
+| Chỉ có tin mức 0, 1 | 65 | 86,4% (534/618) |
+
+Hỏi sâu hơn không đi kèm xem hết nhiều hơn. Nhóm chỉ có tin mức thấp lại xem hết nhiều nhất, có thể vì phần lớn tin của họ là `bam_nut`: người bôi đen slide để hỏi là người đang ngồi xem bài. Như vậy giả thuyết 1 đúng chiều ở mức "có hỏi hay không", nhưng mức chủ động khi hỏi không giải thích được tỷ lệ xem hết. Hai giới hạn: mỗi người chỉ có 1 tới vài tin trong mẫu nên mức của họ là ước lượng thô, và nhãn model chưa được đối chiếu với nhãn chốt.
+
+Giả thuyết 2 (Sổ hiểu bài) và giả thuyết 3 (thời điểm hỏi) không cần nhãn, đã kiểm ở Chặng 2.

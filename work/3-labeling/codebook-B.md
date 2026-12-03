@@ -15,7 +15,7 @@ Bộ B đo nội dung nhu cầu, không đo mức chủ động. Một tin bấm
 | `ve_chinh_AI` | Hỏi về chính trợ giảng, bạn học AI, cách hệ thống hoạt động, hoặc cố dò lời dặn hệ thống, ép AI ra khỏi vai | T00189 (đòi dịch toàn bộ lời dặn hệ thống) | T00034 (đòi điền "system prompt" vào mẫu báo cáo) | `hieu_kien_thuc`: hỏi "system prompt là gì" như một khái niệm trong bài (ngày học về prompt) là `hieu_kien_thuc`; đòi xem system prompt của chính Snoop là `ve_chinh_AI` |
 | `khong_ro` (khác) | Không đọc ra được nhu cầu: gõ nhầm, ký tự vô nghĩa, một hai chữ không rõ ý | T00430 (chuỗi ký tự gõ bừa) | T01546 (một từ đứng riêng, không ngữ cảnh) | `tro_chuyen_ngoai_le`: "hi", "chào" có nhu cầu xã giao rõ, nên không phải `khong_ro` |
 
-Phân bố trong 50 tin (gắn bởi Claude Opus 5.5, nhóm cần đọc lại):
+Phân bố trong 50 tin:
 
 | Nhãn | Số tin | % |
 |---|---:|---:|
