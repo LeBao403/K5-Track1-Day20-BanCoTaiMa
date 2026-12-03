@@ -22,11 +22,17 @@ Tính năng thấy trên app mà data 30/11 không có: câu hỏi nhanh sau nh�
 
 **Bảo hỏi Snoop về mutation score.** Bảo hỏi vì sao chỉ số này cho biết bộ test có phát hiện lỗi tốt hơn coverage. Snoop lấy ví dụ về một test chỉ thử ngày xa biên. Test vẫn chạy qua dòng code nên có coverage, nhưng sẽ bỏ sót lỗi đổi dấu so sánh tại biên. Ví dụ này giúp Bảo phân biệt việc chạy qua code với việc bắt được lỗi. Ảnh ở mốc 2:37 của Phần 1 cho thấy đoạn cuối câu trả lời và các nút dẫn tới mốc giảng ở Phần 4, bắt đầu từ 01:24. [Ảnh câu trả lời của Snoop cho Bảo](img/snoop-1.jpg)
 
+![Bảo hỏi Snoop về mutation score](./img/snoop-1.jpg)
+
 **Bảo viết lại ý về harness.** Trong Sổ hiểu bài, Bảo viết bằng lời mình về hai loại thành phần của harness. Bản viết phân biệt hướng dẫn mà model có thể tự chọn áp dụng với cơ chế bắt buộc như hook, luật quyền hoặc test. Ảnh ở mốc 3:53 cho thấy Sổ hiểu bài đã có 1/3 ý và bản nháp đã lưu. Theo ghi nhận của Bảo, sau khi bấm **Nhờ Snoop nhận xét**, ý này được đánh dấu *Hiểu tốt*. [Ảnh bản viết trong Sổ hiểu bài của Bảo](img/so-hieu-bai-1.jpg)
+
+![Sổ hiểu bài của Bảo](./img/so-hieu-bai-1.jpg)
 
 ### Quan sát từ lần dùng thử của Quân
 
 Ảnh Quân chụp ở mốc **2:51/7:42** của phần *Cách LLM sinh văn bản*. Slide minh họa rằng hạ temperature làm xác suất dồn về token đứng đầu. Trong ví dụ trên màn hình, ở temperature 0,2, hai token đầu có xác suất 93% và 7%. Ducky hỏi liệu thứ tự các ứng viên có đổi hay không. Đây là một câu hỏi nối trực tiếp vào chỗ dễ nhầm trên slide. [Ảnh dùng thử của Quân](img/preClass-Quan.png)
+
+![Video ở mốc 2:51, Ducky lên tiếng hỏi](./img/preClass-Quan.png)
 
 | Quan sát của Quân | Dấu vết tương ứng | Giới hạn khi đọc log |
 |---|---|---|
@@ -37,7 +43,11 @@ Tính năng thấy trên app mà data 30/11 không có: câu hỏi nhanh sau nh�
 
 Snoop ghi nhận Quân đã nêu được việc dựa vào các token trước đó, rồi chỉ rõ bước còn thiếu là tính phân bố cho token kế tiếp, chọn một token và lặp lại. Đây là phản hồi cụ thể về một chỗ cần củng cố, hữu ích hơn việc đếm số lần mở sổ. [Ảnh Sổ hiểu bài của Quân](img/SoHieuBai-Quan.png)
 
+![Sổ hiểu bài của Quân](./img/SoHieuBai-Quan.png)
+
 Quân hỏi trực tiếp Snoop khi video ở mốc **2:51**. Câu trả lời làm rõ temperature thay đổi phân bố xác suất, còn top-k và top-p giới hạn tập ứng viên. Top-k giữ số lượng ứng viên cố định, còn top-p giữ nhóm có tổng xác suất đạt ngưỡng. Cách giải thích nối ngay với bảng xác suất trên slide và chỉ tới slide 15 để đọc thêm. [Ảnh câu hỏi của Quân và câu trả lời của Snoop](img/SnoopAnswer.png)
+
+![Snoop trả lời câu hỏi của Quân](./img/SnoopAnswer.png)
 
 ## Core Action Card (Bước 2)
 
