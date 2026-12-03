@@ -1,5 +1,18 @@
 # AI Support Log
 
+Mỗi người tự ghi dòng của mình. Dòng có "(Bảo)" là của Lê Quân Bảo; công cụ là Claude Opus 5.5 (`claude-opus-5-5`) chạy trong Claude Code.
+
 | Chặng | Dùng AI để làm gì (công cụ, model) | AI sai, hời hợt hoặc bỏ sót ở đâu | Chúng tôi tự sửa hay tự quyết lại điều gì |
 |---|---|---|---|
-| | | | |
+| 2 (Bảo) | Claude viết code pandas lọc tài khoản và tính 5 ngã rẽ | Bảng retention theo tuần ban đầu ra tuần 3 chỉ 9,8% vì tính cả người chưa đủ thời gian quan sát (lỗi cắt dữ liệu) | Chỉ tính người có ngày bắt đầu cộng 7(k+1) ngày không quá 01/12, và chỉ báo tuần 1, tuần 2 |
+| 2 (Bảo) | Claude đề xuất dùng `video_ended` làm luật "xem hết" | `video_ended` không tin được cả hai chiều: 63 cặp có ended nhưng mới xem dưới 50% (28 cặp do tua tới cuối), 152 cặp xem từ 90% trở lên mà không có ended | Chọn luật phần đã phát sau khi gộp đoạn trùng, ngưỡng 90%, và báo độ nhạy ở 80% và 95% |
+| 2 (Bảo) | Claude tính giả thuyết 3 (hỏi AI dồn vào vài ngày đầu khi nội dung mở) | Bản đầu lấy ngày mở đầu tiên của mỗi ngày học trên cả hai đợt, nên mốc là ngày của đợt K4, sớm hơn đợt AI20K cả tháng; kết quả ra 19,8% và sai | Chỉ tính đợt AI20K: 44,0% tin chat trong 3 ngày đầu, so với 38,1% lượt mở video |
+| 2 (Bảo) | Claude đọc dấu vết 10 cặp để kiểm tay luật "xem hết" | Luật R2 do chính Claude viết, nên Claude đọc lại dễ đồng ý với luật | Cặp HV2FBEA3 lệch: 241 giây nội dung phát trong 150 giây thực. Kiểm trên toàn bộ thấy 265 cặp (13,0%) như vậy; ghi là giới hạn, chưa đổi luật. Bảo đọc lại các cặp có ghi chú và duyệt |
+| 2 (Bảo) | Hỏi ChatGPT (bản Free, đã tắt dùng dữ liệu để huấn luyện) hai câu của Bước 4, gửi kèm file 03, 04; Claude thao tác trên Chrome và chạy lại số của ChatGPT để so | ChatGPT lấy `video_ended` làm "xem hết" và không lọc `dev`, `labcoach-k3` (ra 39,5%). Câu 2 nó đề xuất lấy mẫu số là tổng số học viên, theo cách đó ra 14,2%. File 05 không gửi được vì hết lượt đính kèm | Giữ luật phần đã phát và mẫu số là người hoạt động; ghi rõ ChatGPT không có file chat khi trả lời câu 2 |
+| 2 (Bảo) | Claude vẽ biểu đồ phần B và ghép dashboard bằng matplotlib | Bản đầu nhãn cuối đường chồng lên chú thích; bản ghép đầu bị cắt nhãn biểu đồ cỡ nhóm và để trống một ô | Bỏ nhãn cuối đường, dời chú thích; sửa lề và đưa 3 insight vào ô trống |
+| 3 (Bảo) | Claude dựng bộ nhãn B từ 50 tin mẫu và viết prompt v1 | Luật nhận tin bấm nút bằng tiền tố bỏ sót tin chép nguyên câu gợi ý trên slide (ví dụ T01057, T00634), và bỏ sót câu "Mình chưa rõ ý …" do nút trong sổ tự điền (T01877) | Thêm luật 10 vào prompt: chép câu gợi ý thì coi như `bam_nut`. Ghi câu "Mình chưa rõ ý …" là tiền tố thứ ba cần thêm |
+| 3 (Bảo) | Claude gắn nhãn A và B cho 300 tin theo prompt v1 | Chưa đo độ khớp. Tin rất ngắn không có ngữ cảnh (kiểu "tôi chịu", "đúng") khó phân giữa `dap_ngan` và `coc_loc`; ranh giới `tu_hoi` và `hoi_sau` phụ thuộc tin trước | Chờ nhãn chốt 30 tin để đo độ khớp, rồi sửa prompt v2 |
+| 3 (Bảo) | Claude vẽ biểu đồ phân bố nhãn A và kiểm lại giả thuyết 1 theo mức chủ động (Bước 7) | Mức của mỗi người lấy từ 1 tới vài tin trong mẫu 300 nên chỉ là ước lượng thô, và dựa trên nhãn model chưa đối chiếu với nhãn chốt | Ghi rõ hai giới hạn này cạnh kết quả; không dùng con số này làm bằng chứng chính khi trả lời sếp |
+| 4 (Bảo) | Claude viết code phân nhóm và chọn ứng viên pro user | Danh sách xếp theo số tin đưa lên đầu cả người nhắn nhiều tin ngắn và tin dò hệ thống (HV125A29: 9 trong 24 tin dưới 3 chữ) | Đếm thêm tin ngắn và tin dò hệ thống cho 12 ứng viên đầu bảng, không chọn HV125A29 |
+| 4 (Bảo) | Claude đọc toàn bộ chat, video, sổ của HVFE6ABE và HV2F457E, gắn nhãn A và soạn chân dung | Luật "từ 5 tin tự viết" xếp HV2F457E vào nhóm Học chủ động dù 22 trong 49 tin không phục vụ học. Bản nháp đầu ghi sai hai số (12 video không phát, đúng là 9; "gấp 6 lần", đúng là 6 tới 9 lần) | Viết insight 1 về điểm yếu của luật đếm tin; sửa hai số. Bảo đọc lại chân dung và duyệt |
+
