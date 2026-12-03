@@ -29,21 +29,31 @@ def pct(a, b):
     return f"{a / b * 100:.1f}% ({a}/{b})" if b else "n/a"
 
 
-# ---- Cap nguoi x video, thoi diem xem het (lan flush cuoi cua cap da dat 90%) ----
+# Thoi diem dau tien tong cac doan khong trung dat 90% do dai.
 pairs = pair_table()
 pairs = pairs[pairs.ma_hv.isin(KEEP)]
-fl = V[(V.su_kien == "video_segments_flushed") & V.ma_hv.isin(KEEP)]
-last_flush = fl.groupby(["ma_hv", "video"]).t.max().rename("t_cuoi")
-pairs = pairs.join(last_flush, on=["ma_hv", "video"])
-done = pairs[pairs.cov_union >= 0.9].copy()
-done["t_xong"] = done.t_cuoi.fillna(done.first_t)
+fl = V[(V.su_kien == "video_segments_flushed") & V.ma_hv.isin(KEEP)].sort_values("t")
+durations = VD.set_index("video").do_dai_giay
+completion_times = []
+for (learner, video), events in fl.groupby(["ma_hv", "video"]):
+    duration = durations.get(video)
+    if pd.isna(duration) or duration <= 0:
+        continue
+    segments = []
+    for event in events.itertuples():
+        segments.extend(parse_segments(event.cac_doan_da_xem))
+        if union_length(segments) >= 0.9 * duration:
+            completion_times.append((learner, video, event.t))
+            break
+completion = pd.DataFrame(completion_times, columns=["ma_hv", "video", "t_xong"])
+done = pairs.merge(completion, on=["ma_hv", "video"], how="inner")
 
 # ---- 1. Activation: xem het >= 1 video trong 7 ngay ke tu hanh dong hoc dau tien ----
 elig = start[start <= END - pd.Timedelta(days=7)].index
 first_done = done.groupby("ma_hv").t_xong.min()
 d = (first_done.reindex(elig) - start.reindex(elig)).dt.days
-out("Activation (xem het 1 video trong 7 ngay dau)", pct(int((d <= 6).sum()), len(elig)))
-out("  - mau so: nguoi hoat dong co ngay bat dau truoc 24/11 (du 7 ngay quan sat)", len(elig))
+out("Activation (xem het 1 video trong 7 ngay dau)", pct(int(d.between(0, 6).sum()), len(elig)))
+out("  - mau so: nguoi hoat dong co ngay bat dau den het 24/11 (du 7 ngay quan sat)", len(elig))
 
 # ---- 2. Engagement tan suat: so ngay hoc moi tuan co hoat dong ----
 LEARN["tuan"] = LEARN.ngay.dt.to_period("W-SUN")

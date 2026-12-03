@@ -35,17 +35,24 @@ def title(ax, t, sub):
 pairs = pair_table()
 pk = pairs[pairs.ma_hv.isin(KEEP) & pairs.dur.notna() & (pairs.union_sec > 0)]
 xs = list(range(0, 101, 5))
-ys = [100 * (pk.cov_union >= x / 100 - 1e-9).mean() for x in xs]
+ys = []
+for x in xs:
+    reached = pk.apply(
+        lambda row: any(start <= row.dur * x / 100 <= end for start, end in row.segs),
+        axis=1,
+    )
+    ys.append(100 * reached.mean())
+pd.DataFrame({"vi_tri_pct": xs, "so_cap": [round(y * len(pk) / 100) for y in ys], "tong_cap": len(pk)}).to_csv(OUT / "video_drop_curve.csv", index=False)
 fig, ax = plt.subplots(figsize=(8, 4.2))
 ax.plot(xs, ys, color=BLUE, lw=2, marker="o", ms=4)
 for x in (10, 50, 90, 100):
     y = ys[xs.index(x)]
     ax.annotate(f"{y:.0f}%", (x, y), textcoords="offset points", xytext=(0, 8),
                 ha="center", fontsize=9, color=TEXT)
-ax.set_xlabel("% độ dài video đã xem (gộp đoạn xem lại)")
-ax.set_ylabel("% cặp người × video còn xem tới mốc")
+ax.set_xlabel("Vị trí trong video (% độ dài)")
+ax.set_ylabel("% cặp có đoạn phát tại vị trí")
 ax.set_ylim(0, 105)
-title(ax, "Video: người học bỏ dở ở đâu",
+title(ax, "Video: vị trí nào được phát",
       f"Mẫu số: {vn(len(pk))} cặp người × video có phát ít nhất 1 giây. "
       f"Thêm {vn(int(((pairs.ma_hv.isin(KEEP)) & pairs.dur.notna() & (pairs.union_sec == 0)).sum()))} cặp mở mà không phát giây nào, không vẽ ở đây.")
 fig.tight_layout()
@@ -60,6 +67,7 @@ for lab, m, col in [("Tự viết", ~c.bam_nut, BLUE), ("Bấm nút (app tự đ
     d = c[m]
     ax.scatter(d.phut, d.ngay_hoc, s=14, color=col, alpha=0.55, edgecolors="white",
                linewidths=0.4, label=f"{lab}: {vn(len(d))} tin")
+c.groupby(["ngay_hoc", "phut", "bam_nut"]).size().rename("so_tin").reset_index().to_csv(OUT / "chat_vi_tri_tong_hop.csv", index=False)
 ax.set_xlabel("Vị trí trong video khi gửi tin (phút)")
 ax.set_ylabel("Ngày học")
 ax.invert_yaxis()

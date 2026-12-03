@@ -174,7 +174,7 @@ curve.to_frame().to_csv(OUT / "video_drop_curve.csv")
 # =============================================================================
 ne = NE[NE.ma_hv.isin(KEEP)]
 opened = set(ne[ne.su_kien == "so_hieu_bai_opened"].ma_hv)
-wrote = set(N[N.ma_hv.isin(KEEP)].ma_hv) | set(ne[ne.su_kien == "so_hieu_bai_reviewed"].ma_hv)
+wrote = set(N[N.ma_hv.isin(KEEP) & N.hoc_vien_viet.fillna("").str.strip().ne("")].ma_hv) | set(ne[ne.su_kien == "so_hieu_bai_reviewed"].ma_hv)
 rewrote = set(N[N.ma_hv.isin(KEEP) & (N.so_lan_nho_nhan_xet >= 2)].ma_hv)
 act_after = set(lr[lr.t >= NOTEBOOK_LAUNCH].ma_hv)
 dens = {"tong_tai_khoan_sau_loc": len(KEEP), "nguoi_hoat_dong_toan_bo": len(ACTIVE),

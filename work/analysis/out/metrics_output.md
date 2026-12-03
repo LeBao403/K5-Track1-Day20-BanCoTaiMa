@@ -1,7 +1,7 @@
 # Output metrics.py
 
-- Activation (xem het 1 video trong 7 ngay dau): 24.7% (151/612)
--   - mau so: nguoi hoat dong co ngay bat dau truoc 24/11 (du 7 ngay quan sat): 612
+- Activation (xem het 1 video trong 7 ngay dau): 26.0% (159/612)
+-   - mau so: nguoi hoat dong co ngay bat dau den het 24/11 (du 7 ngay quan sat): 612
 - Engagement tan suat: trung vi so ngay hoc / tuan co hoat dong: 1 (trung binh 1.73, 1183 nguoi-tuan)
 - Do sau video: cap da phat >= 1s duoc xem het: 69.0% (2033/2945)
 - Do rong (tu 17/11): so tinh nang dung trung binh: 1.70; dung du 3: 20.3% (63/310)
@@ -14,11 +14,11 @@ tuan
 2026-10-12/2026-10-18               77                     11  14.3
 2026-10-19/2026-10-25               12                      2  16.7
 2026-10-26/2026-11-01               10                      1  10.0
-2026-11-02/2026-11-08               71                     11  15.5
-2026-11-09/2026-11-15              393                    111  28.2
-2026-11-16/2026-11-22              199                     94  47.2
-2026-11-23/2026-11-29              242                     63  26.0
-2026-11-30/2026-12-06               76                     12  15.8
+2026-11-02/2026-11-08               71                     17  23.9
+2026-11-09/2026-11-15              393                    118  30.0
+2026-11-16/2026-11-22              199                     92  46.2
+2026-11-23/2026-11-29              242                     51  21.1
+2026-11-30/2026-12-06               76                      3   3.9
 - Dung tro giang AI (>= 1 tin bat ky): 44.3% (297/670)
 - Dung tro giang AI (>= 1 tin khong phai bam nut): 39.9% (267/670)
 - Do tre AI tra loi (giay): trung vi / p90: 2.4 / 4.7 (n=1656)

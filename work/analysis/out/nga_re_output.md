@@ -99,7 +99,7 @@
 | dinh_nghia | so_nguoi | %/tong_tai_khoan_sau_loc (2089) | %/nguoi_hoat_dong_toan_bo (670) | %/nguoi_hoat_dong_tu_17/11 (310) |
 |---|---|---|---|---|
 | U1: mo tab so | 115.0 | 5.5 | 17.2 | 37.1 |
-| U2: viet >=1 y (co ban viet hoac duoc nhan xet) | 27.0 | 1.3 | 4.0 | 8.7 |
+| U2: viet >=1 y (co ban viet hoac duoc nhan xet) | 26.0 | 1.2 | 3.9 | 8.4 |
 | U3: viet lai sau nhan xet (nho nhan xet >=2 lan) | 17.0 | 0.8 | 2.5 | 5.5 |
 
 ### N5a. Ti le quay lai, mau so = 670 nguoi hoat dong

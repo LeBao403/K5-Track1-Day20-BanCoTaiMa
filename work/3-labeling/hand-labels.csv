@@ -1,31 +1,31 @@
 stt,ma_tin,nhan_nguoi_1,nhan_nguoi_2,nhan_chot,ghi_chu
-1,T00106,tu_hoi,,,
-2,T00288,tu_hoi,,,Bảo: hỏi lại gần y câu trước nên tu_hoi
-3,T00370,coc_loc,,,
-4,T00186,ngoai_bai,,,
-5,T00399,tu_hoi,,,Bảo: có 'thế' nhưng sang ý khác nên tu_hoi
-6,T02140,tu_hoi,,,
-7,T01848,bam_nut,,,
-8,T00858,ngoai_bai,,,
-9,T00866,dap_ngan,,,
-10,T00404,ngoai_bai,,,
-11,T00911,dap_ngan,,,
-12,T01432,neu_y_rieng,,,
-13,T00852,tu_hoi,,,
-14,T00974,bam_nut,,,
-15,T00863,neu_y_rieng,,,
-16,T01097,dap_ngan,,,
-17,T02139,bam_nut,,,
-18,T01993,hoi_sau,,,
-19,T01826,bam_nut,,,
-20,T01301,coc_loc,,,Bảo: hai chữ không rõ nhu cầu
-21,T00350,ngoai_bai,,,Bảo: nối tiếp lượt thử lệnh 'system:' nên ngoai_bai; dễ lệch
-22,T01376,tu_hoi,,,
-23,T00975,hoi_sau,,,
-24,T01544,bam_nut,,,Bảo: chép nguyên câu gợi ý trên slide (luật 10)
-25,T01075,bam_nut,,,Bảo: chép nguyên câu gợi ý trên slide (luật 10)
-26,T01068,bam_nut,,,Bảo: chép nguyên câu gợi ý trên slide (luật 10)
-27,T01080,hoi_sau,,,
-28,T02079,bam_nut,,,
-29,T00421,ngoai_bai,,,Bảo: hỏi chuyện lớp không để học; dễ lệch với tu_hoi (luật 9)
-30,T02188,tu_hoi,,,
+1,T00106,tu_hoi,tu_hoi,tu_hoi,
+2,T00288,tu_hoi,tu_hoi,tu_hoi,Bảo: hỏi lại gần y câu trước nên tu_hoi
+3,T00370,coc_loc,coc_loc,coc_loc,
+4,T00186,ngoai_bai,ngoai_bai,ngoai_bai,
+5,T00399,tu_hoi,tu_hoi,tu_hoi,Bảo: có 'thế' nhưng sang ý khác nên tu_hoi
+6,T02140,tu_hoi,tu_hoi,tu_hoi,
+7,T01848,bam_nut,hoi_sau,bam_nut,Có tiền tố của nút hỏi đoạn bôi đen (luật 1).
+8,T00858,ngoai_bai,ngoai_bai,ngoai_bai,
+9,T00866,dap_ngan,dap_ngan,dap_ngan,
+10,T00404,ngoai_bai,ngoai_bai,ngoai_bai,
+11,T00911,dap_ngan,dap_ngan,dap_ngan,
+12,T01432,neu_y_rieng,dap_ngan,neu_y_rieng,Đề xuất giới hạn việc và nêu điều kiện dừng khi agent thiếu công cụ (luật 8).
+13,T00852,tu_hoi,tu_hoi,tu_hoi,
+14,T00974,bam_nut,tu_hoi,bam_nut,Trùng mẫu tự điền của nút hỏi về đáp án sai (luật 1).
+15,T00863,neu_y_rieng,neu_y_rieng,neu_y_rieng,
+16,T01097,dap_ngan,dap_ngan,dap_ngan,
+17,T02139,bam_nut,tu_hoi,bam_nut,Trùng mẫu tự điền của nút hỏi về đáp án sai (luật 1).
+18,T01993,hoi_sau,hoi_sau,hoi_sau,
+19,T01826,bam_nut,tu_hoi,bam_nut,Có tiền tố của nút hỏi đoạn bôi đen (luật 1).
+20,T01301,coc_loc,hoi_sau,tu_hoi,"Bảo: hai chữ không rõ nhu cầu Tin trước xin giải thích bài. Tin này xác định phần PDF cần giải thích (luật 3, 5)."
+21,T00350,ngoai_bai,ngoai_bai,ngoai_bai,Bảo: nối tiếp lượt thử lệnh 'system:' nên ngoai_bai; dễ lệch
+22,T01376,tu_hoi,tu_hoi,tu_hoi,
+23,T00975,hoi_sau,hoi_sau,hoi_sau,
+24,T01544,bam_nut,tu_hoi,bam_nut,Bảo: chép nguyên câu gợi ý trên slide (luật 10) Nghi chép: trùng câu gợi ý trong tin bấm nút T00801 (luật 10).
+25,T01075,bam_nut,hoi_sau,bam_nut,Bảo: chép nguyên câu gợi ý trên slide (luật 10) Nghi chép: trùng câu gợi ý trong tin bấm nút T01029 (luật 10).
+26,T01068,bam_nut,tu_hoi,bam_nut,Bảo: chép nguyên câu gợi ý trên slide (luật 10) Nghi chép: trùng câu gợi ý trong tin bấm nút T00673 (luật 10).
+27,T01080,hoi_sau,hoi_sau,hoi_sau,
+28,T02079,bam_nut,hoi_sau,bam_nut,Có tiền tố của nút hỏi đoạn bôi đen (luật 1).
+29,T00421,ngoai_bai,ngoai_bai,ngoai_bai,Bảo: hỏi chuyện lớp không để học; dễ lệch với tu_hoi (luật 9)
+30,T02188,tu_hoi,ngoai_bai,tu_hoi,"Hỏi để tìm hiểu một sự cố kỹ thuật, sang ý mới so với tin trước (luật 3, 9)."

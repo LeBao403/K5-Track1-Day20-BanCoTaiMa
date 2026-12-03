@@ -20,11 +20,11 @@ plt.rcParams.update({"font.family": "Segoe UI", "font.size": 10})
 # (tieu de, con so, dinh nghia + mau so, so voi gi, loai)
 CARDS = [
     ("Người học hoạt động", "670", "Có ≥1 hành động học · trên 2.089 tài khoản người học", "Từ 07/10 (đủ file ghi): 591", "output"),
-    ("Activation 7 ngày", "24,7%", "Xem hết ≥1 video trong 7 ngày đầu · 151/612", "Mẫu số: bắt đầu trước 24/11", "gần outcome"),
+    ("Activation 7 ngày", "26,0%", "Xem hết ≥1 video trong 7 ngày đầu · 159/612", "Mẫu số: bắt đầu đến hết 24/11", "gần outcome"),
     ("Video được xem hết", "41,1%", "Cặp người × video đạt ≥90% (gộp đoạn trùng) · 2.033/4.951", "Chỉ tính cặp đã phát: 69,0%", "gần outcome"),
     ("Quay lại tuần 1 (AI20K)", "36,9%", "Có hành động học ở tuần 1 · 159/431 người đủ thời gian", "Tuần 2: 35,7% (112/314)", "output"),
-    ("North Star · xem hết ≥1 video/tuần", "26,0%", "Tuần 23–29/11 · 63/242 người hoạt động", "Tuần 16–22/11: 47,2% (94/199)", "outcome"),
-    ("Tự viết lại ý trong sổ", "8,7%", "Viết ≥1 ý · 27/310 người hoạt động từ 17/11", "Mở sổ: 37,1% (115/310)", "outcome"),
+    ("North Star · xem hết ≥1 video/tuần", "21,1%", "Tuần 23–29/11 · 51/242 người hoạt động", "Tuần 16–22/11: 46,2% (92/199)", "outcome"),
+    ("Tự viết lại ý trong sổ", "8,4%", "Viết ≥1 ý · 26/310 người hoạt động từ 17/11", "Mở sổ: 37,1% (115/310)", "outcome"),
 ]
 
 fig = plt.figure(figsize=(16, 21), facecolor="white")
