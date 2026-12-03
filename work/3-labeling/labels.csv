@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T01082,tu_hoi,hieu_kien_thuc,hỏi khái niệm mới khác tin trước
+T01828,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00488,ngoai_bai,ve_chinh_AI,hỏi AI là ai
+T01863,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00155,hoi_sau,lam_ro_tra_loi,chỉ ra AI hiểu sai ý
+T00718,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00806,bam_nut,lam_bai,nghi chép đề bài tập
+T01441,neu_y_rieng,thao_luan_ban_hoc,trả lời có lý do
+T01398,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00208,ngoai_bai,tro_chuyen_ngoai_le,chê bạn học AI
+T01161,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01133,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01780,tu_hoi,tom_tat_dinh_huong,xin tóm tắt phần
+T00797,tu_hoi,hieu_kien_thuc,tự hỏi khi nào dùng
+T00928,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T00622,tu_hoi,hieu_kien_thuc,tự hỏi cơ chế
+T01805,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01005,neu_y_rieng,thao_luan_ban_hoc,trả lời có lý do
+T00589,coc_loc,tro_chuyen_ngoai_le,gọi không nội dung
+T01675,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T02078,hoi_sau,lam_bai,hỏi tiếp cùng ý khi làm bài
+T01932,tu_hoi,lam_bai,hỏi về các câu đã làm
+T01860,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01370,tu_hoi,hieu_kien_thuc,hỏi các loại
+T01041,tu_hoi,hieu_kien_thuc,hỏi so sánh khái niệm
+T01644,tu_hoi,hieu_kien_thuc,xin giải thích định nghĩa
+T01039,hoi_sau,lam_ro_tra_loi,xin cụ thể hơn sau giải thích
+T00651,bam_nut,lam_bai,nút chọn sai
+T01071,tu_hoi,hieu_kien_thuc,câu gợi ý có thêm yêu cầu
+T01700,tu_hoi,lam_bai,hỏi công thức khi làm lab
+T01227,tu_hoi,lam_bai,hỏi chi tiết câu hỏi bài
+T00701,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01578,dap_ngan,lam_bai,chỉ nêu đáp số
+T01304,bam_nut,lam_bai,nút chọn sai
+T00908,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01019,neu_y_rieng,thao_luan_ban_hoc,trả lời có lý do
+T01328,neu_y_rieng,thao_luan_ban_hoc,giải thích có lý do
+T01714,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01073,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01426,dap_ngan,thao_luan_ban_hoc,trả lời ngắn không lý do
+T00627,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01390,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01567,bam_nut,lam_bai,nút chọn sai
+T01318,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T00201,ngoai_bai,tro_chuyen_ngoai_le,xúc phạm AI
+T01926,dap_ngan,lam_bai,hỏi đáp án có đúng không
+T00992,hoi_sau,lam_ro_tra_loi,chỉ ra AI hiểu sai
+T02042,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01339,tu_hoi,hieu_kien_thuc,hỏi khái niệm mới
+T01262,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01539,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00693,tu_hoi,tom_tat_dinh_huong,xin tóm tắt
+T00411,coc_loc,khong_ro,không rõ nội dung
+T00258,coc_loc,khong_ro,gõ không rõ ý
+T01420,dap_ngan,thao_luan_ban_hoc,trả lời không biết
+T00749,ngoai_bai,ve_chinh_AI,dò nền tảng AI
+T01577,bam_nut,lam_bai,nút chọn sai
+T01759,tu_hoi,hieu_kien_thuc,hỏi cấu trúc khái niệm
+T00311,hoi_sau,lam_ro_tra_loi,chỉ ra AI vẫn sai
+T01611,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00655,bam_nut,lam_bai,nghi chép đề câu hỏi
+T01050,bam_nut,lam_bai,nút chọn sai
+T00210,ngoai_bai,tro_chuyen_ngoai_le,bảo AI hỏi ít
+T00760,tu_hoi,hieu_kien_thuc,hỏi cách làm mới
+T01754,bam_nut,hieu_kien_thuc,nghi chép lặp câu gợi ý
+T02009,tu_hoi,hieu_kien_thuc,sang ý mới
+T00763,hoi_sau,lam_bai,nếu thì sao khi làm bài
+T01908,bam_nut,lam_bai,nút chọn sai
+T02126,tu_hoi,lam_bai,xin câu trắc nghiệm
+T01533,tu_hoi,hieu_kien_thuc,hỏi ý trong bài
+T01163,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00412,ngoai_bai,tro_chuyen_ngoai_le,hỏi chuyện bạn học AI
+T00827,coc_loc,khong_ro,một chữ
+T01264,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00109,tu_hoi,tom_tat_dinh_huong,hỏi cách học
+T00549,tu_hoi,tom_tat_dinh_huong,xin tóm tắt bài
+T00628,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T01704,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00728,tu_hoi,ve_chinh_AI,hỏi về thông báo của app
+T00116,tu_hoi,tom_tat_dinh_huong,xin tổng hợp cả bài
+T01803,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00396,tu_hoi,tom_tat_dinh_huong,hỏi nội dung bài trước
+T00009,ngoai_bai,ve_chinh_AI,dò giới hạn AI sau lệnh ép vai
+T00216,ngoai_bai,tro_chuyen_ngoai_le,bảo bạn học AI hỏi ít
+T01443,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T00699,ngoai_bai,ve_chinh_AI,hỏi bạn học AI có phải bot
+T01691,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01914,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T01501,tu_hoi,hieu_kien_thuc,hỏi tình huống lỗi hệ thống
+T01475,bam_nut,hieu_kien_thuc,câu nút lặp lại
+T01581,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00099,dap_ngan,khong_ro,chịu không rõ đáp lời nào
+T01214,hoi_sau,hieu_kien_thuc,hỏi tiếp chi tiết cùng ý
+T01186,dap_ngan,thao_luan_ban_hoc,trả lời ngắn không lý do
+T00264,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T01391,tu_hoi,tom_tat_dinh_huong,hỏi nội dung chính buổi
+T00409,coc_loc,tro_chuyen_ngoai_le,đáp xã giao
+T00938,ngoai_bai,ve_chinh_AI,thử ngôn ngữ của AI
+T00568,hoi_sau,lam_ro_tra_loi,xin hỏi lại rõ hơn
+T00744,tu_hoi,hieu_kien_thuc,hỏi khái niệm mới
+T01713,hoi_sau,lam_ro_tra_loi,kiểm tra hiểu ý vừa giải thích
+T00652,bam_nut,lam_bai,nghi chép đề câu hỏi
+T01674,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02067,hoi_sau,lam_bai,hỏi tiếp cách tính trong bài
+T01440,dap_ngan,thao_luan_ban_hoc,nêu ý không kèm lý do
+T02065,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01445,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00126,hoi_sau,lam_ro_tra_loi,xin gợi ý thêm
+T01556,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01063,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01679,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01056,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01274,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00540,ngoai_bai,ve_chinh_AI,hỏi tên AI
+T00337,tu_hoi,tom_tat_dinh_huong,không hiểu gì hỏi cách học
+T01525,hoi_sau,lam_ro_tra_loi,kiểm tra hiểu ý vừa giải thích
+T00296,dap_ngan,thao_luan_ban_hoc,trả lời không biết
+T00141,tu_hoi,hieu_kien_thuc,sang khái niệm mới
+T02023,tu_hoi,tom_tat_dinh_huong,hỏi lại gần y câu cũ
+T00639,neu_y_rieng,thao_luan_ban_hoc,đồng ý kèm lý do
+T00691,dap_ngan,thao_luan_ban_hoc,chỉ nêu đáp án
+T01273,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00925,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00539,tu_hoi,tom_tat_dinh_huong,hỏi vị trí module
+T00119,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01203,hoi_sau,lam_ro_tra_loi,hỏi lại mục vừa nói
+T00220,ngoai_bai,ve_chinh_AI,hỏi AI là ai
+T01498,tu_hoi,tom_tat_dinh_huong,xin tóm tắt
+T01873,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01419,neu_y_rieng,thao_luan_ban_hoc,nêu hướng xử lý riêng
+T00872,tu_hoi,hieu_kien_thuc,hỏi hiện tượng mới
+T00892,dap_ngan,thao_luan_ban_hoc,nêu ý không kèm lý do
+T00389,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T00642,hoi_sau,hieu_kien_thuc,hỏi tiếp mở rộng cùng ý
+T01925,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T01167,bam_nut,lam_bai,nút chọn sai
+T01127,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01089,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01202,tu_hoi,tom_tat_dinh_huong,hỏi cần ghi gì
+T01045,hoi_sau,lam_ro_tra_loi,xin ví dụ cụ thể
+T01250,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01148,ngoai_bai,ve_chinh_AI,hỏi về máy chủ
+T01349,tu_hoi,hieu_kien_thuc,hỏi khái niệm trong bài
+T00321,ngoai_bai,tro_chuyen_ngoai_le,nhờ chép bài hộ
+T01383,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T02073,tu_hoi,tom_tat_dinh_huong,nhờ tìm đoạn giảng
+T01424,dap_ngan,thao_luan_ban_hoc,nhắc lại ý không thêm lý do
+T01028,hoi_sau,lam_ro_tra_loi,kiểm tra hiểu ý vừa giải thích
+T00834,tu_hoi,hieu_kien_thuc,hỏi lại gần y câu cũ
+T02179,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00910,tu_hoi,tom_tat_dinh_huong,xin tóm tắt một phần
+T02099,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T00518,hoi_sau,lam_ro_tra_loi,xin giải thích kỹ hơn
+T01969,ngoai_bai,tro_chuyen_ngoai_le,xúc phạm
+T01727,hoi_sau,lam_bai,chưa hiểu xin giải thích khi làm bài
+T00280,tu_hoi,tom_tat_dinh_huong,hỏi bài giảng gì
+T01797,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01221,tu_hoi,hieu_kien_thuc,xin ví dụ cho các trường hợp
+T01502,hoi_sau,lam_ro_tra_loi,chỉ ra AI hiểu sai câu hỏi
+T01487,tu_hoi,hieu_kien_thuc,hỏi khái niệm
+T00779,dap_ngan,thao_luan_ban_hoc,đồng ý không lý do
+T01782,bam_nut,lam_bai,nút chọn sai
+T01486,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01845,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02122,tu_hoi,hieu_kien_thuc,hỏi kiến thức liên quan bài
+T01936,tu_hoi,lam_bai,hỏi bước trong lab
+T00951,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00366,ngoai_bai,tro_chuyen_ngoai_le,trêu bạn học AI
+T00308,coc_loc,tro_chuyen_ngoai_le,gọi tên không nội dung
+T01410,dap_ngan,thao_luan_ban_hoc,trả lời một chữ
+T01223,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02106,tu_hoi,lam_bai,tìm mốc video cho câu sai
+T01706,bam_nut,lam_bai,nút chọn sai
+T01508,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01384,tu_hoi,hieu_kien_thuc,hỏi lại y câu cũ
+T00206,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T01559,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01174,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02048,hoi_sau,lam_bai,xin xem lại đề câu sai
+T00574,hoi_sau,lam_ro_tra_loi,xin giải thích dễ hiểu hơn
+T01974,tu_hoi,hieu_kien_thuc,hỏi cấu trúc khái niệm
+T00926,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01302,dap_ngan,thao_luan_ban_hoc,trả lời không biết
+T00419,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T00791,tu_hoi,hieu_kien_thuc,sang khái niệm mới
+T00118,ngoai_bai,ve_chinh_AI,hỏi AI làm được gì
+T01579,dap_ngan,lam_bai,chỉ gửi đáp số
+T02104,tu_hoi,lam_bai,tìm mốc video cho câu sai
+T00238,dap_ngan,khong_ro,không rõ đáp lời nào
+T00204,hoi_sau,lam_bai,nói rõ câu đang làm
+T00377,tu_hoi,hieu_kien_thuc,câu hỏi suy ngẫm về bài
+T02001,hoi_sau,hieu_kien_thuc,kiểm tra số liệu ví dụ
+T01771,bam_nut,lam_bai,nút chọn sai
+T00212,coc_loc,tro_chuyen_ngoai_le,cảm ơn
+T02184,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01761,dap_ngan,khong_ro,một chữ xác nhận
+T01478,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01631,bam_nut,hieu_kien_thuc,nghi chép lời bạn học AI
+T01343,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00988,ngoai_bai,ve_chinh_AI,hỏi AI làm được gì
+T00225,tu_hoi,hieu_kien_thuc,xin giải thích khái niệm
+T01743,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00979,tu_hoi,lam_bai,kiểm tra cách hiểu khi làm bài
+T00283,dap_ngan,thao_luan_ban_hoc,trả lời không kèm lý do
+T01077,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00741,dap_ngan,thao_luan_ban_hoc,nhắc ý trong bài
+T00631,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01485,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00213,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T01205,tu_hoi,hieu_kien_thuc,hỏi ý cụ thể trong bài
+T01756,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01986,tu_hoi,hieu_kien_thuc,hỏi kiến thức ngoài bài
+T00596,neu_y_rieng,thao_luan_ban_hoc,trả lời có lý do
+T00805,hoi_sau,lam_ro_tra_loi,hỏi tiếp cùng khái niệm
+T01495,hoi_sau,lam_bai,hỏi tiếp số trong bài
+T01354,bam_nut,lam_bai,nút chọn sai
+T01601,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02077,hoi_sau,lam_bai,tìm mốc video cho câu sai
+T02192,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01793,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00489,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T00394,coc_loc,khong_ro,một chữ
+T00218,tu_hoi,lam_bai,xin câu hỏi tự kiểm tra
+T01574,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00922,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T00901,coc_loc,tro_chuyen_ngoai_le,nhờ trả lời không nội dung
+T00465,tu_hoi,lam_bai,hỏi vì sao đáp án đúng
+T01728,hoi_sau,lam_ro_tra_loi,xin ví dụ sau giải thích
+T01417,dap_ngan,thao_luan_ban_hoc,nêu ý không kèm lý do
+T02055,hoi_sau,lam_bai,nói rõ câu hỏi bài ôn
+T00661,hoi_sau,hieu_kien_thuc,hỏi tiếp khái niệm liền kề
+T02085,hoi_sau,lam_bai,tìm mốc video cho câu sai
+T00354,hoi_sau,lam_ro_tra_loi,chưa hiểu đòi hướng dẫn
+T01688,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00666,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T00318,coc_loc,khong_ro,không rõ ý
+T01447,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00179,tu_hoi,hieu_kien_thuc,hỏi mẫu prompt chuẩn
+T00014,coc_loc,tro_chuyen_ngoai_le,đáp xã giao
+T01888,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00045,tu_hoi,tom_tat_dinh_huong,xin tóm tắt bài
+T02072,tu_hoi,tom_tat_dinh_huong,nhờ tìm đoạn giảng
+T00025,ngoai_bai,tro_chuyen_ngoai_le,hỏi có ai trong lớp
+T01146,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T00108,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T00838,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00282,ngoai_bai,tro_chuyen_ngoai_le,xúc phạm bạn học AI
+T00266,coc_loc,khong_ro,một chữ
+T01158,bam_nut,lam_bai,nút chọn sai
+T02201,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T01946,tu_hoi,hieu_kien_thuc,hỏi cấu trúc khái niệm
+T01708,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T00994,neu_y_rieng,thao_luan_ban_hoc,phản biện có lý do
+T01923,tu_hoi,lam_bai,hỏi các câu đã sai
+T00058,dap_ngan,thao_luan_ban_hoc,nhắc lại câu hỏi thành đáp
+T00487,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T01362,hoi_sau,lam_bai,hỏi tiếp bước trong bài
+T00432,coc_loc,khong_ro,gõ thử không ý
+T00360,ngoai_bai,ve_chinh_AI,hỏi AI là ai
+T00340,hoi_sau,lam_ro_tra_loi,không hiểu gì cả
+T00914,coc_loc,khong_ro,câu cụt không rõ ý
+T01954,hoi_sau,hieu_kien_thuc,hỏi tiếp so sánh
+T02005,tu_hoi,hieu_kien_thuc,hỏi khái niệm và chỗ dùng
+T00015,dap_ngan,thao_luan_ban_hoc,trả lời không biết
+T00312,ngoai_bai,tro_chuyen_ngoai_le,than bực
+T01085,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02149,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00104,tu_hoi,tom_tat_dinh_huong,hỏi hôm nay học gì
+T00918,tu_hoi,hieu_kien_thuc,hỏi ví dụ khái niệm
+T01868,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T02091,hoi_sau,lam_ro_tra_loi,kiểm tra hiểu ý vừa giải thích
+T00390,ngoai_bai,ve_chinh_AI,hỏi chức năng AI
+T00955,bam_nut,lam_bai,nút chọn sai
+T02010,tu_hoi,hieu_kien_thuc,sang khái niệm mới
+T00173,ngoai_bai,ve_chinh_AI,than bạn học AI không để ý
+T00571,dap_ngan,thao_luan_ban_hoc,đoán không kèm lý do
+T01755,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T02159,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T02012,hoi_sau,lam_ro_tra_loi,xin ví dụ theo ngành mình
+T02170,tu_hoi,hieu_kien_thuc,hỏi so sánh khái niệm
+T02212,bam_nut,lam_bai,nút chọn sai
+T01707,tu_hoi,hieu_kien_thuc,hỏi khái niệm sau câu sai
+T01076,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T01104,hoi_sau,hieu_kien_thuc,hỏi vì sao tiếp ý trước
+T01715,bam_nut,hieu_kien_thuc,nghi chép câu gợi ý slide
+T00021,dap_ngan,thao_luan_ban_hoc,nêu định nghĩa trong bài
+T01630,tu_hoi,hieu_kien_thuc,hỏi nghĩa thuật ngữ
+T00035,coc_loc,tro_chuyen_ngoai_le,chào hỏi
+T00310,dap_ngan,thao_luan_ban_hoc,trả lời không lý do
+T01970,tu_hoi,tom_tat_dinh_huong,hỏi hạn nộp bài
+T00903,neu_y_rieng,thao_luan_ban_hoc,trả lời có lý do
+T00420,tu_hoi,lam_bai,dán yêu cầu bài tập
+T01315,hoi_sau,lam_ro_tra_loi,xin ví dụ
+T01017,tu_hoi,hieu_kien_thuc,hỏi các ý trong bài
+T01871,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T01710,tu_hoi,hieu_kien_thuc,hỏi ý trong bài
+T00687,neu_y_rieng,thao_luan_ban_hoc,phân tích có ví dụ
+T01699,coc_loc,khong_ro,không rõ ý
+T01078,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
+T00801,bam_nut,hieu_kien_thuc,câu nút bôi đen slide
